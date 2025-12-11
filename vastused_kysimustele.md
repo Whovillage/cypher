@@ -163,7 +163,7 @@ See on versioonihalduse (Git) andmebaas, mis salvestab kogu projekti ajaloo.
 ### 12. Korralik README.md
 
 **Struktuur:**
-```markdown
+
 # Projekti nimi
 
 Lühike kirjeldus, mida projekt teeb.
@@ -184,7 +184,6 @@ Kuidas programmi kasutada...
 
 ## Autorid
 - Nimi
-```
 
 **Miks vajalik:**
 - Esmamulje projektist
