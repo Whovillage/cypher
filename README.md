@@ -12,11 +12,13 @@ Konsoolipõhine Java rakendus teksti krüpteerimiseks ja dekrüpteerimiseks klas
 
 Eesti täpitähed (ä, ö, ü, õ), numbrid ja kirjavahemärgid jäävad muutmata.
 
-## Nõuded
-
-- Java 11 või uuem
-
 ## Kompileerimine ja käivitamine
+
+```bash
+./run.sh
+```
+
+Või manuaalselt:
 
 ```bash
 # Kompileeri
@@ -29,6 +31,12 @@ java -cp out ee.cypher.Main
 ## Testide käivitamine
 
 Testid kasutavad JUnit 5 raamistikku. Lae alla [junit-platform-console-standalone](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-console-standalone) JAR fail.
+
+```bash
+./test.sh
+```
+
+Või manuaalselt:
 
 ```bash
 # Kompileeri testid
